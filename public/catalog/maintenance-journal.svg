@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="480" viewBox="0 0 720 480" fill="none">
+  <rect width="720" height="480" rx="24" fill="#E9F1F4"/>
+  <circle cx="595" cy="93" r="115" fill="#D6E4E8"/>
+  <ellipse cx="360" cy="393" rx="172" ry="25" fill="#C5D5DA"/>
+  <rect x="232" y="71" width="256" height="323" rx="18" fill="#174A59"/>
+  <path d="M259 71H274V394H259C244.088 394 232 381.912 232 367V98C232 83.088 244.088 71 259 71Z" fill="#0F3946"/>
+  <rect x="295" y="123" width="152" height="7" rx="3.5" fill="#85B9B7"/>
+  <text x="370" y="183" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="24" font-weight="700">ЖУРНАЛ</text>
+  <text x="370" y="218" text-anchor="middle" fill="#D3E5E5" font-family="Arial, sans-serif" font-size="17">УЧЁТА ТО</text>
+  <path d="M302 260H418M302 281H418M302 302H400" stroke="#85B9B7" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="370" cy="348" r="20" fill="#E7B853"/>
+  <path d="M360 348L367 355L381 339" stroke="#174A59" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="480" viewBox="0 0 720 480" fill="none">
+  <rect width="720" height="480" rx="24" fill="#F7F1E3"/>
+  <circle cx="591" cy="96" r="116" fill="#EFE3C3"/>
+  <rect x="191" y="53" width="338" height="336" rx="18" fill="#FFFDF7" stroke="#E2D6BA" stroke-width="8"/>
+  <path d="M360 94L435 225H285L360 94Z" fill="#E3A932"/>
+  <path d="M360 137V185" stroke="#FFF" stroke-width="11" stroke-linecap="round"/>
+  <circle cx="360" cy="204" r="7" fill="#FFF"/>
+  <text x="360" y="272" text-anchor="middle" fill="#6C5525" font-family="Arial, sans-serif" font-size="19" font-weight="700">РАБОТАЙ БЕЗОПАСНО</text>
+  <rect x="270" y="298" width="180" height="8" rx="4" fill="#E4D8BD"/>
+  <rect x="294" y="319" width="132" height="8" rx="4" fill="#E4D8BD"/>
+  <text x="360" y="431" text-anchor="middle" fill="#755C26" font-family="Arial, sans-serif" font-size="19" font-weight="700">ПЛАКАТ · ФОРМАТ А2</text>
+</svg>

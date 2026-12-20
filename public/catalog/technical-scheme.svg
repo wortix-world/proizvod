@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="480" viewBox="0 0 720 480" fill="none">
+  <rect width="720" height="480" rx="24" fill="#EAF0F8"/>
+  <circle cx="573" cy="90" r="112" fill="#D5E0F0"/>
+  <rect x="166" y="67" width="388" height="310" rx="16" fill="#FDFEFF" stroke="#C8D6E7" stroke-width="8"/>
+  <rect x="189" y="91" width="342" height="220" rx="8" fill="#173D65"/>
+  <path d="M212 135H506M212 177H506M212 219H506M252 107V294M327 107V294M402 107V294M477 107V294" stroke="#4779A8" stroke-width="2" opacity=".8"/>
+  <path d="M230 262L279 236L321 249L363 192L401 217L451 145L498 169" stroke="#F0BE5B" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="363" cy="192" r="8" fill="#FFF"/>
+  <circle cx="451" cy="145" r="8" fill="#FFF"/>
+  <rect x="240" y="330" width="240" height="12" rx="6" fill="#D6E0E9"/>
+  <text x="360" y="414" text-anchor="middle" fill="#274A70" font-family="Arial, sans-serif" font-size="20" font-weight="700">ТЕХНИЧЕСКАЯ СХЕМА · А1</text>
+</svg>

@@ -1,0 +1,136 @@
+{
+  "equipment": [
+    {
+      "id": 1,
+      "name": "Компрессор К-500",
+      "inventoryNumber": "INV-001",
+      "category": "Компрессорное оборудование",
+      "location": "Цех №1",
+      "status": "active",
+      "nextMaintenanceDate": "2025-05-15"
+    },
+    {
+      "id": 2,
+      "name": "Газорегуляторный пункт ГРП-2",
+      "inventoryNumber": "INV-002",
+      "category": "Газораспределение",
+      "location": "Участок №2",
+      "status": "maintenance",
+      "nextMaintenanceDate": "2025-04-20"
+    }
+  ],
+  "executors": [
+    {
+      "id": 1,
+      "fullName": "Иванов И.И.",
+      "position": "Инженер КИПиА",
+      "department": "Служба ТО",
+      "phone": "+373-777-00001"
+    },
+    {
+      "id": 2,
+      "fullName": "Петров П.П.",
+      "position": "Слесарь-ремонтник",
+      "department": "Ремонтный цех",
+      "phone": "+373-777-00002"
+    }
+  ],
+  "works": [
+    {
+      "id": 1,
+      "equipmentId": 1,
+      "executorId": 1,
+      "title": "Плановое ТО-1 компрессора",
+      "plannedDate": "2025-05-15",
+      "completedDate": "2026-12-20",
+      "status": "done"
+    },
+    {
+      "id": 2,
+      "equipmentId": 2,
+      "executorId": 2,
+      "title": "Ревизия запорной арматуры",
+      "plannedDate": "2025-04-20",
+      "completedDate": "2026-12-20",
+      "status": "done"
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Бланки и журналы"
+    },
+    {
+      "id": 2,
+      "name": "Техническая документация"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "categoryId": 1,
+      "title": "Журнал учета ТО оборудования",
+      "description": "Формат А4, 64 листа, твердая обложка.",
+      "price": 120,
+      "imageUrl": "/catalog/maintenance-journal.svg",
+      "available": true
+    },
+    {
+      "id": 2,
+      "categoryId": 2,
+      "title": "Схема технологическая (печать А1)",
+      "description": "Цветная печать на плоттере, ламинация.",
+      "price": 350,
+      "imageUrl": "/catalog/technical-scheme.svg",
+      "available": true
+    },
+    {
+      "categoryId": 1,
+      "description": "Регистрация выявленных неисправностей, сроков устранения и ответственных исполнителей.",
+      "imageUrl": "/catalog/defect-log.svg",
+      "available": true,
+      "price": 180,
+      "title": "Журнал дефектов и неисправностей оборудования",
+      "id": 3
+    },
+    {
+      "categoryId": 1,
+      "description": "Форма для фиксации выполненных работ по техническому обслуживанию оборудования.",
+      "imageUrl": "/catalog/work-act.svg",
+      "available": true,
+      "price": 15,
+      "title": "Бланк акта выполненных работ по ТО",
+      "id": 4
+    },
+    {
+      "categoryId": 2,
+      "description": "Печатный паспорт для учёта характеристик, осмотров и истории обслуживания оборудования.",
+      "imageUrl": "/catalog/equipment-passport.svg",
+      "available": true,
+      "price": 240,
+      "title": "Паспорт технического состояния оборудования",
+      "id": 5
+    },
+    {
+      "categoryId": 2,
+      "description": "Наглядный информационный плакат по основным правилам безопасной эксплуатации.",
+      "imageUrl": "/catalog/safety-poster.svg",
+      "available": true,
+      "price": 290,
+      "title": "Плакат «Безопасная эксплуатация оборудования» А2",
+      "id": 6
+    }
+  ],
+  "requests": [
+    {
+      "id": 1,
+      "customerName": "Сидоров А.В.",
+      "phone": "+373-777-12345",
+      "productId": 1,
+      "quantity": 2,
+      "comment": "Нужна доставка в филиал",
+      "createdAt": "2025-04-01",
+      "status": "completed"
+    }
+  ]
+}

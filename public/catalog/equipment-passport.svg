@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="480" viewBox="0 0 720 480" fill="none">
+  <rect width="720" height="480" rx="24" fill="#F0EDF7"/>
+  <circle cx="600" cy="100" r="112" fill="#E0D9EF"/>
+  <ellipse cx="360" cy="396" rx="176" ry="24" fill="#DAD4E7"/>
+  <path d="M222 104C272 88 320 96 360 122V370C320 344 272 337 222 353V104Z" fill="#FFF" stroke="#CCC2DF" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M498 104C448 88 400 96 360 122V370C400 344 448 337 498 353V104Z" fill="#FFF" stroke="#CCC2DF" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M360 123V369" stroke="#A899C2" stroke-width="6"/>
+  <rect x="248" y="150" width="82" height="10" rx="5" fill="#8A75AA"/>
+  <rect x="248" y="177" width="88" height="7" rx="3.5" fill="#D7D0E3"/>
+  <rect x="248" y="196" width="77" height="7" rx="3.5" fill="#D7D0E3"/>
+  <circle cx="429" cy="174" r="36" fill="#E9E3F2"/>
+  <path d="M412 174L424 186L448 160" stroke="#746091" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="395" y="229" width="67" height="8" rx="4" fill="#D7D0E3"/>
+  <rect x="395" y="250" width="75" height="8" rx="4" fill="#D7D0E3"/>
+  <text x="360" y="431" text-anchor="middle" fill="#62527D" font-family="Arial, sans-serif" font-size="19" font-weight="700">ПАСПОРТ ОБОРУДОВАНИЯ</text>
+</svg>
